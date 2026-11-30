@@ -1,0 +1,81 @@
+{
+  "partitions": {
+    "train": {
+      "groups": [
+        "CAM-1",
+        "CAM-2",
+        "CAM-3",
+        "CAM-4",
+        "CAM-7"
+      ],
+      "sample_ids": [
+        "S-1",
+        "S-10",
+        "S-11",
+        "S-12",
+        "S-19",
+        "S-2",
+        "S-20",
+        "S-21",
+        "S-3",
+        "S-4",
+        "S-5",
+        "S-6",
+        "S-7",
+        "S-8",
+        "S-9"
+      ],
+      "count": 15,
+      "labels": {
+        "dent": 4,
+        "normal": 8,
+        "scratch": 3
+      },
+      "missing_labels": []
+    },
+    "validation": {
+      "groups": [
+        "CAM-5",
+        "CAM-8"
+      ],
+      "sample_ids": [
+        "S-13",
+        "S-14",
+        "S-15",
+        "S-22",
+        "S-23",
+        "S-24"
+      ],
+      "count": 6,
+      "labels": {
+        "dent": 1,
+        "normal": 3,
+        "scratch": 2
+      },
+      "missing_labels": []
+    },
+    "test": {
+      "groups": [
+        "CAM-6"
+      ],
+      "sample_ids": [
+        "S-16",
+        "S-17",
+        "S-18"
+      ],
+      "count": 3,
+      "labels": {
+        "dent": 1,
+        "normal": 1,
+        "scratch": 1
+      },
+      "missing_labels": []
+    }
+  },
+  "target_ratios": {
+    "train": 0.6,
+    "validation": 0.2,
+    "test": 0.2
+  },
+  "seed": 37
+}
